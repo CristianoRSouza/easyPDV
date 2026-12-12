@@ -1,0 +1,28 @@
+{
+  "name": "easypdv-v2",
+  "private": true,
+  "version": "0.1.0",
+  "engines": { "node": ">=22.12" },
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "build": "npm run build -w @easypdv/shared && npm run build -w @easypdv/api && npm run build -w @easypdv/web",
+    "build:shared": "npm run build -w @easypdv/shared",
+    "dev:api": "npm run start:dev -w @easypdv/api",
+    "dev:web": "npm run dev -w @easypdv/web",
+    "db:migrate": "npm run db:migrate -w @easypdv/api",
+    "db:seed": "npm run db:seed -w @easypdv/api",
+    "db:test": "npm run db:test -w @easypdv/api",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "@types/node": "^22.16.5",
+    "eslint": "^9.32.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.12.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.69.0"
+  }
+}

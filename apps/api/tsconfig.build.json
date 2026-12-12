@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  // Build de produção: fora tudo que é só de teste (dublês, cenários, fixtures, dados de teste),
+  // senão vai parar no dist/ e na imagem.
+  "compilerOptions": { "incremental": false },
+  "exclude": [
+    "node_modules",
+    "dist",
+    "src/test",
+    "src/**/test",
+    "src/**/test-util",
+    "src/**/dados-de-teste.ts",
+    "**/*.test.ts",
+    "**/*.spec.ts"
+  ]
+}

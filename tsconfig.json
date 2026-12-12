@@ -1,0 +1,5 @@
+{
+  // Só para o IDE navegar entre os workspaces. Cada um builda com o próprio toolchain.
+  "files": [],
+  "references": [{ "path": "./packages/shared" }, { "path": "./apps/api" }, { "path": "./apps/web" }]
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.next/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+coverage/
+.trava-build
+
+# Saídas dos adaptadores simulados (impressões em apps/api/var/impressoes)
+var/
